@@ -71,7 +71,7 @@ The dashboard consists of three main pages:
 ## Contact
 - Sadiq Oluwaseyi Oladapo (Transport Management Graduate(BSc),Data Analysis)
 - https://www.linkedin.com/in/oluwaseyi-sadiq-1896a1443
-- sadiqoluwaseyioladapo007@gmail.com
+- sadiqoluwaseyi007@gmail.com
 - +2348167313752
 
 
